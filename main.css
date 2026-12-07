@@ -1,0 +1,70 @@
+
+
+body {
+    background-color: #fff8ee;
+    color: #573b2a;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    background-color: #f5dfc5;
+    text-align: center;
+    padding: 50px;
+}
+
+h2 {
+    color: #8b5e3c;
+}
+
+.knapp {
+    background-color: #8b5e3c;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.knapp2 {
+    background-color: #c28b60;
+}
+
+.recept {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+#recept {
+    text-align: center;
+    padding: 20px;
+}
+
+#om {
+    background-color: #f5dfc5;
+    text-align: center;
+    padding: 30px;
+}
+
+footer {
+    background-color: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
